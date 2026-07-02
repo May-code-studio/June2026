@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="June2026.ConsoleApp/June2026.ConsoleApp.csproj" />
+  <Project Path="June2026.ConsoleApp2/June2026.ConsoleApp2.csproj" Id="b3d09df3-d0fb-4518-b637-69150a72e79f" />
+  <Project Path="June2026ConsoleApp3/June2026ConsoleApp3.csproj" Id="7c4e00f3-e97f-43e3-bf35-6bf65bc18aac" />
 </Solution>
